@@ -1,0 +1,14 @@
+{
+  "name": "Retail Navy",
+  "dataColors": [
+    "#3666a8",
+    "#c94c4c",
+    "#3f8f6b",
+    "#1b1f3b",
+    "#e0a030",
+    "#7b8794"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1b1f3b",
+  "tableAccent": "#1b1f3b"
+}

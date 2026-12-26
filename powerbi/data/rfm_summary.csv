@@ -1,0 +1,5 @@
+segment,customers,sales,avg_orders
+Lapsing high value,4723,14479649.0,1.57
+Recent high value,4519,14305841.0,1.94
+Recent lower value,4723,319621.0,1.36
+Lapsing lower value,4519,253567.0,1.11
